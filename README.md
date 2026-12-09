@@ -82,7 +82,7 @@ private static final boolean DEBUG = true;
 Then check logcat:
 
 ```bash
-adb logcat -s BotBlocker
+adb logcat -s TelegramNoPayment
 ```
 
 ---
